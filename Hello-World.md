@@ -9,5 +9,5 @@
   ```
 3. Run file from terminal as : 
    ``` python 
-     python3 run.py
+   python3 run.py
    ```
