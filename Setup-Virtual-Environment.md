@@ -1,4 +1,6 @@
-# **Linux**
+# **Virtual Environment**
+
+## Virtualenv
 
 _python3_
  1. ``` sudo apt-get install python3-pip ```
@@ -17,4 +19,7 @@ _python2_
 **deactivate virtual environment** 
 
 ``` deactivate ```
-# Windows
+
+## Pivenv
+- https://pipenv-fork.readthedocs.io/en/latest/
+- https://realpython.com/pipenv-guide/
