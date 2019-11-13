@@ -1,0 +1,5 @@
+- [Codewars](https://www.codewars.com/)
+- [HackerRank](https://www.hackerrank.com/)
+- [Project Euler](https://projecteuler.net/)
+- [100+ python programming challenges](https://github.com/zhiwehu/Python-programming-exercises/blob/master/100%2B%20Python%20challenging%20programming%20exercises.txt) 
+- [Practice Python](https://www.practicepython.org/) 
