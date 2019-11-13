@@ -1,0 +1,2 @@
+- https://www.digitalocean.com/community/tutorials/how-to-contribute-to-open-source-getting-started-with-git
+- https://www.computerhope.com/issues/ch001927.htm
