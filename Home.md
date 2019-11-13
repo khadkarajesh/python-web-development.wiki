@@ -1,1 +1,5 @@
-Welcome to the python-web-development wiki!
+Prerequisite:
+ 
+- Install Python3 
+- Download Pycharm Community Edition
+
