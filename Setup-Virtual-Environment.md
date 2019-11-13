@@ -23,3 +23,11 @@ _python2_
 ## Pivenv
 - https://pipenv-fork.readthedocs.io/en/latest/
 - https://realpython.com/pipenv-guide/
+
+# Install Library
+``` python
+ pip install flask
+```
+# Freeze Libraries Dependencies
+1. create file requirements.txt
+2. add dependencies using command ``` pip freeze > requirements.txt ```
