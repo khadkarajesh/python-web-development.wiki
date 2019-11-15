@@ -1,3 +1,5 @@
+# Single inheritance
+
 ```python
 # create class user
 class User:
@@ -45,3 +47,6 @@ doctor = Doctor('Dr. Bob', 'KTM', 'OPD', 'SUN: 7-8')
 doctor.diagnose_patient(patient)
 
 ```
+
+# Multiple Inheritance
+----
