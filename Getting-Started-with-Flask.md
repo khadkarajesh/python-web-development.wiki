@@ -52,6 +52,8 @@ Finally, Run the application you will get your API on the following URL:
 http://127.0.0.1:5000/v1
 ```
 
+--------
+
 Our final code will be:
 ``` python
 from flask import Flask
