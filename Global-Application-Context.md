@@ -1,1 +1,1 @@
-Global Application Contenxt
+Global Application Context
