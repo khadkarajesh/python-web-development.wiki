@@ -1,17 +1,16 @@
 The HTTP protocol provides the HTTP verbs such as GET, POST, PUT, PATCH, DELETE and many more to communicate with the server resources. HTTP verbs are used for different purposes: 
 
-## HTTP Verbs
+## Frequently Used HTTP Verbs
 
-### GET
-Used for the information retrieval
-### POST
-Used to create a new resource that has yet to be identified by the origin server
-### PUT
-Used to create or update the resources that have been sent in the payload
-### PATCH
-Used to update the single attribute of Resources
-### DELETE
-Used to delete the resource in server with nobody content in response
+_GET_ - Used for the information retrieval
+
+_POST_- Used to create a new resource that has yet to be identified by the origin server
+
+_PUT_ - Used to create or update the resources that have been sent in the payload
+
+_PATCH_ - Used to update the single attribute of Resources
+
+_DELETE_ - Used to delete the resource in server with nobody content in response
 
 ## Frequently Used HTTP Status codes
 
