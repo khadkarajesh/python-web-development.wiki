@@ -1,3 +1,9 @@
+_**Prerequisites**_ 
+
+Must installed the Postgres on your local machine.
+
+------
+ 
 After successful installation of the Postgres, follow these steps:
 
 Postgres consist of ```postgres``` as a default admin user with all privileges in the database. You can access that user by using the command in Postgres shell.
