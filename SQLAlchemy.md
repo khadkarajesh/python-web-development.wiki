@@ -60,4 +60,6 @@ if user:
    user.password = data['password']
    db.session.commit()
 ```
+[Commit](https://github.com/khadkarajesh/python-web-development/commit/14d41fddea8df036431cfe6f3accda87f6791602) contains the changes made in our previous code with the implementation of the database:
+
 
