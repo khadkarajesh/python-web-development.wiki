@@ -1,0 +1,3 @@
+- Celery Installation
+- Database Operation
+- Integration with flask
